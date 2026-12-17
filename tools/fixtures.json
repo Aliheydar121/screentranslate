@@ -1,0 +1,114 @@
+[
+  {
+    "name": "en_light_dialog",
+    "width": 640,
+    "height": 120,
+    "back": "#F3F3F3",
+    "fore": "#1B1B1B",
+    "fontPx": 19,
+    "marginX": 24,
+    "marginY": 20,
+    "lineGap": 14,
+    "lines": ["Save changes before closing?", "Cancel          Save"]
+  },
+  {
+    "name": "en_dark_dialog",
+    "width": 660,
+    "height": 120,
+    "back": "#202020",
+    "fore": "#E8E8E8",
+    "fontPx": 19,
+    "marginX": 24,
+    "marginY": 20,
+    "lineGap": 14,
+    "lines": ["Are you sure you want to delete this file?", "This action cannot be undone."]
+  },
+  {
+    "name": "en_light_paragraph",
+    "width": 720,
+    "height": 150,
+    "back": "#FFFFFF",
+    "fore": "#202020",
+    "fontPx": 17,
+    "marginX": 22,
+    "marginY": 18,
+    "lineGap": 12,
+    "lines": [
+      "The quick brown fox jumps over the lazy dog.",
+      "Screen translation should be fast, accurate and lightweight.",
+      "Select any region of the screen to begin."
+    ]
+  },
+  {
+    "name": "en_small_strip",
+    "width": 430,
+    "height": 44,
+    "back": "#F7F7F7",
+    "fore": "#222222",
+    "fontPx": 14,
+    "marginX": 14,
+    "marginY": 13,
+    "lineGap": 8,
+    "lines": ["Download completed successfully"]
+  },
+  {
+    "name": "en_dark_buttons",
+    "width": 540,
+    "height": 50,
+    "back": "#2B2B2B",
+    "fore": "#F0F0F0",
+    "fontPx": 16,
+    "marginX": 18,
+    "marginY": 15,
+    "lineGap": 8,
+    "lines": ["Settings      Copy translation      Re-translate"]
+  },
+  {
+    "name": "ru_light_dialog",
+    "width": 660,
+    "height": 120,
+    "back": "#F3F3F3",
+    "fore": "#1B1B1B",
+    "fontPx": 19,
+    "marginX": 24,
+    "marginY": 20,
+    "lineGap": 14,
+    "lines": ["Сохранить изменения перед закрытием?", "Отмена          Сохранить"]
+  },
+  {
+    "name": "ru_dark_paragraph",
+    "width": 700,
+    "height": 100,
+    "back": "#1E1E1E",
+    "fore": "#E6E6E6",
+    "fontPx": 18,
+    "marginX": 22,
+    "marginY": 18,
+    "lineGap": 12,
+    "lines": ["Программа работает быстро и точно.", "Выделите область экрана для перевода."]
+  },
+  {
+    "name": "el_light_dialog",
+    "width": 640,
+    "height": 120,
+    "back": "#F3F3F3",
+    "fore": "#1B1B1B",
+    "fontPx": 19,
+    "marginX": 24,
+    "marginY": 20,
+    "lineGap": 14,
+    "lines": ["Αποθήκευση αλλαγών πριν το κλείσιμο;", "Άκυρο          Αποθήκευση"]
+  },
+  {
+    "name": "el_dark_strip",
+    "width": 470,
+    "height": 46,
+    "back": "#202020",
+    "fore": "#E8E8E8",
+    "fontPx": 16,
+    "marginX": 16,
+    "marginY": 14,
+    "lineGap": 8,
+    "lines": ["Καλώς ήρθατε στην εφαρμογή"]
+  }
+]

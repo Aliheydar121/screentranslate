@@ -1,0 +1,2 @@
+Save changes before closing?
+Cancel          Save

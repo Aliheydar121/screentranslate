@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>ScreenTranslate.Core</RootNamespace>
+    <AssemblyName>ScreenTranslate.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Native payload is excluded: the App embeds and provisions tesseract55.dll / leptonica-1.87.0.dll
+         itself so single-file publishing works (see NativeLibraryProvisioner and TesseractOcrEngine). -->
+    <PackageReference Include="TesseractOCR" Version="5.5.8" ExcludeAssets="native" />
+    <PackageReference Include="System.Drawing.Common" Version="10.0.16" />
+  </ItemGroup>
+
+</Project>

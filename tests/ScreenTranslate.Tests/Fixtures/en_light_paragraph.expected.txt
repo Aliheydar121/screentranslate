@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+Screen translation should be fast, accurate and lightweight.
+Select any region of the screen to begin.
